@@ -1,0 +1,106 @@
+
+================================================================================
+TWITTER SENTIMENT ANALYSIS - EDA & FEATURE EXTRACTION REPORT
+================================================================================
+
+DATASET OVERVIEW
+----------------
+Training Set:
+  - Total Rows: 74,682
+  - Total Columns: 4
+  - Missing Values: 686
+
+Validation Set:
+  - Total Rows: 1,000
+  - Total Columns: 4
+  - Missing Values: 0
+
+SENTIMENT DISTRIBUTION (Training)
+----------------------------------
+sentiment
+Negative      22542
+Positive      20832
+Neutral       18318
+Irrelevant    12990
+
+Percentages:
+sentiment
+Negative      30.18
+Positive      27.89
+Neutral       24.53
+Irrelevant    17.39
+
+SENTIMENT DISTRIBUTION (Validation)
+------------------------------------
+sentiment
+Neutral       285
+Positive      277
+Negative      266
+Irrelevant    172
+
+Percentages:
+sentiment
+Neutral       28.5
+Positive      27.7
+Negative      26.6
+Irrelevant    17.2
+
+TOP 10 TOPICS
+-------------
+topic
+TomClancysRainbowSix         2400
+MaddenNFL                    2400
+Microsoft                    2400
+LeagueOfLegends              2394
+CallOfDuty                   2394
+Verizon                      2382
+CallOfDutyBlackopsColdWar    2376
+ApexLegends                  2376
+Facebook                     2370
+WorldOfCraft                 2364
+
+TEXT FEATURE STATISTICS (Training Set)
+---------------------------------------
+        text_length    word_count  avg_word_length  hashtag_count  mention_count     url_count  exclamation_count  question_count
+count  74682.000000  74682.000000     74682.000000        74682.0   74682.000000  74682.000000       74682.000000    74682.000000
+mean     107.811963     19.059198         4.927210            0.0       0.238170      0.021558           0.394017        0.177874
+std       79.798839     14.480861         4.920309            0.0       0.752127      0.145605           3.401042        2.147658
+min        1.000000      0.000000         0.000000            0.0       0.000000      0.000000           0.000000        0.000000
+25%       45.000000      8.000000         4.040000            0.0       0.000000      0.000000           0.000000        0.000000
+50%       90.000000     15.000000         4.571429            0.0       0.000000      0.000000           0.000000        0.000000
+75%      152.000000     27.000000         5.250000            0.0       0.000000      0.000000           0.000000        0.000000
+max      957.000000    198.000000       396.000000            0.0      24.000000      2.000000         184.000000      198.000000
+
+FEATURES EXTRACTED
+------------------
+1. text_length - Total character count
+2. word_count - Total word count
+3. avg_word_length - Average length of words
+4. char_count - Character count (excluding spaces)
+5. punctuation_count - Number of punctuation marks
+6. uppercase_count - Number of uppercase letters
+7. lowercase_count - Number of lowercase letters
+8. digit_count - Number of digits
+9. hashtag_count - Number of hashtags (#)
+10. mention_count - Number of mentions (@)
+11. url_count - Number of URLs
+12. exclamation_count - Number of exclamation marks (!)
+13. question_count - Number of question marks (?)
+14. stopword_count - Number of common stopwords
+
+VISUALIZATIONS GENERATED
+-------------------------
+1. sentiment_distribution.png - Sentiment distribution charts
+2. top_topics.png - Top 15 topics bar chart
+3. feature_distributions.png - Feature distribution by sentiment
+4. correlation_heatmap.png - Feature correlation matrix
+
+OUTPUT FILES
+------------
+1. twitter_training_with_features.csv - Training data with extracted features
+2. twitter_validation_with_features.csv - Validation data with extracted features
+3. eda_report.txt - This summary report
+
+================================================================================
+Report Generated: 2025-12-23 15:55:33
+================================================================================

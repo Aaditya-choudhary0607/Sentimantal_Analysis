@@ -1,0 +1,243 @@
+====================================================================================================
+DETAILED ERROR ANALYSIS REPORT
+====================================================================================================
+
+Generated: 2025-12-23 16:11:46
+Total Errors Analyzed: 8,513
+
+----------------------------------------------------------------------------------------------------
+SUMMARY STATISTICS
+----------------------------------------------------------------------------------------------------
+Average Confidence on Errors: 0.4576
+Median Confidence on Errors: 0.4296
+Average Text Length: 105.4 characters
+Average Word Count: 18.7 words
+
+----------------------------------------------------------------------------------------------------
+DETAILED ERROR EXAMPLES
+----------------------------------------------------------------------------------------------------
+
+
+ERROR #1
+----------------------------------------------------------------------------------------------------
+Text: ". "Johnson & Johnson pauses COVID-19 vaccine trial over patient exhibiting an 'unexplained illness'"  twitter.com/i/events/13158…"
+
+True Label: Negative
+Predicted: Neutral
+Confidence: 98.22%
+
+Probability Scores:
+  Neutral     : 98.22%
+  Negative    :  1.60%
+  Positive    :  0.16%
+  Irrelevant  :  0.02%
+
+====================================================================================================
+
+ERROR #2
+----------------------------------------------------------------------------------------------------
+Text: "F . "Johnson & Johnson pauses COVID-19 vaccine trial over patient exhibiting an 'unexplained illness'"  twitter.com/i/events/13158…"
+
+True Label: Negative
+Predicted: Neutral
+Confidence: 98.22%
+
+Probability Scores:
+  Neutral     : 98.22%
+  Negative    :  1.60%
+  Positive    :  0.16%
+  Irrelevant  :  0.02%
+
+====================================================================================================
+
+ERROR #3
+----------------------------------------------------------------------------------------------------
+Text: "Johnson & Johnson discontinues it's talc based powder in U S A & Canada for allegedly having  some cancerous metals therein..  .  "
+
+True Label: Negative
+Predicted: Neutral
+Confidence: 97.15%
+
+Probability Scores:
+  Neutral     : 97.15%
+  Negative    :  2.73%
+  Positive    :  0.10%
+  Irrelevant  :  0.02%
+
+====================================================================================================
+
+ERROR #4
+----------------------------------------------------------------------------------------------------
+Text: "From @TheHill: Johnson & Johnson announced Monday that it had become the second company to halt its trials on a COVID-19 vaccine due to an "unexplained illness" affecting a trial participant."
+
+True Label: Negative
+Predicted: Neutral
+Confidence: 96.95%
+
+Probability Scores:
+  Neutral     : 96.95%
+  Negative    :  2.76%
+  Positive    :  0.20%
+  Irrelevant  :  0.08%
+
+====================================================================================================
+
+ERROR #5
+----------------------------------------------------------------------------------------------------
+Text: "Johnson & Johnson Reports Positive Preclinical Results for COVID-19 Vaccine @ JNJNews buff.ly / 33abtFt"
+
+True Label: Positive
+Predicted: Neutral
+Confidence: 96.55%
+
+Probability Scores:
+  Neutral     : 96.55%
+  Positive    :  1.78%
+  Negative    :  1.51%
+  Irrelevant  :  0.16%
+
+====================================================================================================
+
+ERROR #6
+----------------------------------------------------------------------------------------------------
+Text: "Johnson & Johnson have temporarily paused further dosing in all their COVID-19 vaccine candidate clinical trials due to an unexplained illness in a study participant. . . The participant’s illness is being reviewed and evaluated by their internal clinical and safety physicians. pic.twitter.com/z8pucJj2Yh"
+
+True Label: Negative
+Predicted: Neutral
+Confidence: 96.51%
+
+Probability Scores:
+  Neutral     : 96.51%
+  Negative    :  3.10%
+  Positive    :  0.29%
+  Irrelevant  :  0.10%
+
+====================================================================================================
+
+ERROR #7
+----------------------------------------------------------------------------------------------------
+Text: "C Johnson & Johnson have temporarily paused further dosing in all their COVID-19 vaccine candidate clinical trials due to an unexplained illness in a study participant. . . The participant’s illness is being reviewed and evaluated by their internal clinical and safety physicians. pic.twitter.com/z8pucJj2Yh"
+
+True Label: Negative
+Predicted: Neutral
+Confidence: 96.51%
+
+Probability Scores:
+  Neutral     : 96.51%
+  Negative    :  3.10%
+  Positive    :  0.29%
+  Irrelevant  :  0.10%
+
+====================================================================================================
+
+ERROR #8
+----------------------------------------------------------------------------------------------------
+Text: "Interesting XBOX IS The BEST CONCSOLE is what I would have said at the age of 15, but now who cares as long as cross-platform becomes more of a thing, let's do it"
+
+True Label: Neutral
+Predicted: Positive
+Confidence: 26.75%
+
+Probability Scores:
+  Positive    : 26.75%
+  Irrelevant  : 25.34%
+  Neutral     : 25.25%
+  Negative    : 22.66%
+
+====================================================================================================
+
+ERROR #9
+----------------------------------------------------------------------------------------------------
+Text: "I never cared about a CoD,... but that'what s simply fantastic! Everyone should know who Yuri Bezmenov personally is and the message he brought over with him for us!"
+
+True Label: Neutral
+Predicted: Negative
+Confidence: 26.70%
+
+Probability Scores:
+  Negative    : 26.70%
+  Positive    : 26.18%
+  Neutral     : 25.83%
+  Irrelevant  : 21.28%
+
+====================================================================================================
+
+ERROR #10
+----------------------------------------------------------------------------------------------------
+Text: "I look hopeful"
+
+True Label: Irrelevant
+Predicted: Neutral
+Confidence: 26.60%
+
+Probability Scores:
+  Neutral     : 26.60%
+  Positive    : 26.33%
+  Negative    : 24.95%
+  Irrelevant  : 22.11%
+
+====================================================================================================
+
+ERROR #11
+----------------------------------------------------------------------------------------------------
+Text: "Zifa risks being struck off of Foward Funds set by<unk>.blogdady.com/zifa-dangers-b..."
+
+True Label: Irrelevant
+Predicted: Negative
+Confidence: 26.54%
+
+Probability Scores:
+  Negative    : 26.54%
+  Positive    : 25.79%
+  Neutral     : 25.50%
+  Irrelevant  : 22.17%
+
+====================================================================================================
+
+ERROR #12
+----------------------------------------------------------------------------------------------------
+Text: "My GLP has his first @DonorsChoose project up and there’s a match from @verizon! Help me show him how amazing this community is and get this class set of headphones funded for him!  donorschoose.org/project/headph… @klillico72 @StanLevenson @craignewmark"
+
+True Label: Neutral
+Predicted: Negative
+Confidence: 26.48%
+
+Probability Scores:
+  Negative    : 26.48%
+  Neutral     : 25.90%
+  Positive    : 24.81%
+  Irrelevant  : 22.81%
+
+====================================================================================================
+
+ERROR #13
+----------------------------------------------------------------------------------------------------
+Text: "You r all Are doing a great service to help the nation at this critical hour. We greatly appreciate all yr humanitarian efforts which is out of yr call and of duty & we are lucky somehow to have received such a humanitarian police team with us... @DCPSouthBCP @CPBlr @BlrCityPolice @BSBommai pl. visit in this facility they feed 1000 + 200 ppl"
+
+True Label: Irrelevant
+Predicted: Positive
+Confidence: 26.43%
+
+Probability Scores:
+  Positive    : 26.43%
+  Neutral     : 26.13%
+  Irrelevant  : 25.34%
+  Negative    : 22.10%
+
+====================================================================================================
+
+ERROR #14
+----------------------------------------------------------------------------------------------------
+Text: "Your also dogshit at csgo"
+
+True Label: Irrelevant
+Predicted: Positive
+Confidence: 25.63%
+
+Probability Scores:
+  Positive    : 25.63%
+  Neutral     : 25.41%
+  Negative    : 24.99%
+  Irrelevant  : 23.97%
+
+====================================================================================================
